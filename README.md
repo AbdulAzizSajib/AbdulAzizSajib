@@ -1,6 +1,8 @@
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./assets/header-dark.svg">
-  <img alt="Abdul Aziz Sajib, Full Stack Software Engineer" src="./assets/header-light.svg" width="100%">
+  <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="./assets/grid-mobile-dark.svg">
+  <source media="(max-width: 600px)" srcset="./assets/grid-mobile-light.svg">
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/grid-dark.svg">
+  <img alt="Abdul Aziz Sajib, Full Stack Software Engineer. Works with TypeScript, JavaScript, Vue.js, Nuxt, React, Next.js, Tailwind CSS, Ant Design, Node.js, Express, Prisma, PostgreSQL, MongoDB, JWT, Pinia, Zustand, Redux, React Query, Docker, Git, Vite, Postman, Figma." src="./assets/grid-light.svg" width="100%">
 </picture>
 
 <p align="center">
@@ -22,6 +24,8 @@
 <tr>
 <td width="50%" valign="top">
 
+<img alt="Score bars and two approvals" src="./assets/project-performance.svg" width="100%">
+
 ### Performance Management System
 
 KPI and KRA tracking with scorecards, dashboards and approvals that go from supervisor to head of department, on monthly, quarterly or yearly cycles.
@@ -32,6 +36,8 @@ KPI and KRA tracking with scorecards, dashboards and approvals that go from supe
 
 </td>
 <td width="50%" valign="top">
+
+<img alt="Form steps filling in an employee ID card" src="./assets/project-onboarding.svg" width="100%">
 
 ### Employee Onboarding System
 
@@ -46,6 +52,8 @@ Multi-step onboarding forms, an admin panel for roles and organisation structure
 <tr>
 <td width="50%" valign="top">
 
+<img alt="A calendar and a live chat" src="./assets/project-planora.svg" width="100%">
+
 ### Planora, event management
 
 Email, Google and OTP sign-in, payments, real-time chat with Socket.IO, and separate dashboards for users and admins.
@@ -56,6 +64,8 @@ Email, Google and OTP sign-in, payments, real-time chat with Socket.IO, and sepa
 
 </td>
 <td width="50%" valign="top">
+
+<img alt="A task moving across a board to done" src="./assets/project-management.svg" width="100%">
 
 ### Project Management System
 
@@ -70,6 +80,8 @@ Team workspaces with projects, tasks and subtasks, role-based membership, real-t
 <tr>
 <td width="50%" valign="top">
 
+<img alt="Mangoes hanging from a branch" src="./assets/project-mango.svg" width="100%">
+
 ### Rajshahi Mango
 
 An online fruit shop with its own admin dashboard.
@@ -81,6 +93,8 @@ An online fruit shop with its own admin dashboard.
 </td>
 <td width="50%" valign="top">
 
+<img alt="A wall of tech icons lighting up in a wave" src="./assets/project-symbols.svg" width="100%">
+
 ### Stack Symbols
 
 An icon library for tech stacks. My portfolio uses its icons.
@@ -90,51 +104,6 @@ An icon library for tech stacks. My portfolio uses its icons.
 </td>
 </tr>
 </table>
-
-## Tech stack
-
-**Frontend**
-
-<p>
-  <img alt="TypeScript" src="https://img.shields.io/badge/TypeScript-171717?style=for-the-badge&logo=typescript&logoColor=3178C6">
-  <img alt="JavaScript" src="https://img.shields.io/badge/JavaScript-171717?style=for-the-badge&logo=javascript&logoColor=F7DF1E">
-  <img alt="Vue.js" src="https://img.shields.io/badge/Vue.js-171717?style=for-the-badge&logo=vuedotjs&logoColor=4FC08D">
-  <img alt="Nuxt" src="https://img.shields.io/badge/Nuxt-171717?style=for-the-badge&logo=nuxt&logoColor=00DC82">
-  <img alt="React" src="https://img.shields.io/badge/React-171717?style=for-the-badge&logo=react&logoColor=61DAFB">
-  <img alt="Next.js" src="https://img.shields.io/badge/Next.js-171717?style=for-the-badge&logo=nextdotjs&logoColor=white">
-  <img alt="Tailwind CSS" src="https://img.shields.io/badge/Tailwind%20CSS-171717?style=for-the-badge&logo=tailwindcss&logoColor=06B6D4">
-  <img alt="Ant Design" src="https://img.shields.io/badge/Ant%20Design-171717?style=for-the-badge&logo=antdesign&logoColor=1677FF">
-</p>
-
-**State and data**
-
-<p>
-  <img alt="Pinia" src="https://img.shields.io/badge/Pinia-171717?style=for-the-badge&logo=pinia&logoColor=FFD859">
-  <img alt="Zustand" src="https://img.shields.io/badge/Zustand-171717?style=for-the-badge">
-  <img alt="Redux" src="https://img.shields.io/badge/Redux-171717?style=for-the-badge&logo=redux&logoColor=9B72D6">
-  <img alt="React Query" src="https://img.shields.io/badge/React%20Query-171717?style=for-the-badge&logo=reactquery&logoColor=FF4154">
-</p>
-
-**Backend**
-
-<p>
-  <img alt="Node.js" src="https://img.shields.io/badge/Node.js-171717?style=for-the-badge&logo=nodedotjs&logoColor=5FA04E">
-  <img alt="Express" src="https://img.shields.io/badge/Express-171717?style=for-the-badge&logo=express&logoColor=white">
-  <img alt="Prisma" src="https://img.shields.io/badge/Prisma-171717?style=for-the-badge&logo=prisma&logoColor=white">
-  <img alt="PostgreSQL" src="https://img.shields.io/badge/PostgreSQL-171717?style=for-the-badge&logo=postgresql&logoColor=6E9FD6">
-  <img alt="MongoDB" src="https://img.shields.io/badge/MongoDB-171717?style=for-the-badge&logo=mongodb&logoColor=47A248">
-  <img alt="JWT" src="https://img.shields.io/badge/JWT-171717?style=for-the-badge&logo=jsonwebtokens&logoColor=white">
-</p>
-
-**Tools**
-
-<p>
-  <img alt="Docker" src="https://img.shields.io/badge/Docker-171717?style=for-the-badge&logo=docker&logoColor=2496ED">
-  <img alt="Git" src="https://img.shields.io/badge/Git-171717?style=for-the-badge&logo=git&logoColor=F05032">
-  <img alt="Vite" src="https://img.shields.io/badge/Vite-171717?style=for-the-badge&logo=vite&logoColor=9499FF">
-  <img alt="Postman" src="https://img.shields.io/badge/Postman-171717?style=for-the-badge&logo=postman&logoColor=FF6C37">
-  <img alt="Figma" src="https://img.shields.io/badge/Figma-171717?style=for-the-badge&logo=figma&logoColor=F24E1E">
-</p>
 
 ## Work experience
 
