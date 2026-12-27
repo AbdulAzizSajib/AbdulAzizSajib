@@ -1,194 +1,165 @@
-<div align="center">
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/header-dark.svg">
+  <img alt="Abdul Aziz Sajib, Full Stack Software Engineer" src="./assets/header-light.svg" width="100%">
+</picture>
 
-![header](https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,100:58a6ff&height=200&section=header&text=ABDUL%20AZIZ%20SAJIB&fontSize=52&fontColor=ffffff&fontAlignY=55&animation=fadeIn)
+<p align="center">
+  <br>
+  I build HR, ERP and e-commerce software that people use to get their work done.<br>
+  Software Engineer at <b>ACI Limited</b> in Dhaka, Bangladesh. Currently exploring Go and backend architecture.
+</p>
 
-### **Frontend-focused Full Stack Engineer · 2.3 Years Experience · Open Source Enthusiast**
+<p align="center">
+  <a href="mailto:abdulazizsajib@gmail.com"><img alt="Get in touch" src="./assets/button-email.svg" height="40"></a>
+  <a href="https://abdulazizsajib.vercel.app"><img alt="Portfolio" src="./assets/button-portfolio.svg" height="40"></a>
+  <a href="https://flowcv.com/resume/gubs48fk1v"><img alt="Resume" src="./assets/button-resume.svg" height="40"></a>
+  <a href="https://www.linkedin.com/in/abdulazizsajib7/"><img alt="LinkedIn" src="./assets/button-linkedin.svg" height="40"></a>
+</p>
 
-[![Portfolio](https://img.shields.io/badge/🌐_Portfolio-000000?style=for-the-badge&logoColor=white)](https://abdulazizsajib.vercel.app)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/abdulazizsajib)
-[![Email](https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:abdulazizsajib@gmail.com)
-[![Location](https://img.shields.io/badge/📍_Dhaka,_Bangladesh-333333?style=for-the-badge)](https://maps.google.com/?q=Dhaka,Bangladesh)
+## Projects
 
-</div>
+<table>
+<tr>
+<td width="50%" valign="top">
 
----
+### Performance Management System
 
-## `> whoami`
+KPI and KRA tracking with scorecards, dashboards and approvals that go from supervisor to head of department, on monthly, quarterly or yearly cycles.
 
-```ts
-const sajib = {
-  name:       "Abdul Aziz Sajib",
-  role:       "Software Engineer @ ACI Limited",
-  experience: "2.3 years",
-  focus:      ["Frontend Engineering", "Full Stack Development", "Clean UI/UX"],
-  stack:      ["TypeScript", "React.js", "Next.js", "Vue.js", "Express.js", "PostgreSQL"],
-  degree:     "B.Sc. Computer Science & Engineering — AIUB (GPA: 3.27)",
-  location:   "Dhaka, Bangladesh 🇧🇩",
-  building:   [
-    "Onboarding & HR Management Systems",
-    "Performance Management Platforms (KPI/KRA)",
-    "CRM Systems & E-Commerce Solutions",
-    "Full-Stack Event Management Platforms",
-  ],
-  motto:      "Ship clean. Think deeply. Build things that last.",
-};
-```
+`Vue.js` `Pinia` `Tailwind CSS`
 
----
+[Open app](https://app.acibd.com/pms-admin/) (ACI login needed)
 
-## `> cat experience.log`
+</td>
+<td width="50%" valign="top">
 
-```
-┌─────────────────────────────────────────────────────────────────────┐
-│  💼  Software Engineer                                              │
-│      ACI Limited  ·  Oct 2024 – Present                            │
-│                                                                     │
-│  ▸ Built responsive, accessible UIs with Vue.js & Tailwind CSS     │
-│  ▸ Integrated REST APIs to improve data flow & app performance      │
-│  ▸ Boosted user engagement by 25% via iterative UX improvements    │
-│  ▸ Collaborated with cross-functional teams on scalable solutions   │
-└─────────────────────────────────────────────────────────────────────┘
+### Employee Onboarding System
 
-┌─────────────────────────────────────────────────────────────────────┐
-│  💼  Frontend Web Developer                                         │
-│      Encoderbase  ·  Nov 2023 – Jun 2024                           │
-│                                                                     │
-│  ▸ Built & maintained CRM system interfaces                        │
-│  ▸ Integrated APIs for seamless data communication                 │
-│  ▸ Improved UI/UX consistency across multiple platforms            │
-└─────────────────────────────────────────────────────────────────────┘
-```
+Multi-step onboarding forms, an admin panel for roles and organisation structure, and automatic ID card generation.
 
----
+`Vue.js` `Pinia` `Tailwind CSS`
 
-## `> tech_stack --list`
+[Open app](https://apps.acibd.com/hr-form/) (ACI login needed)
 
-<div align="center">
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+### Planora, event management
+
+Email, Google and OTP sign-in, payments, real-time chat with Socket.IO, and separate dashboards for users and admins.
+
+`Next.js` `Express` `Prisma` `PostgreSQL`
+
+[View code](https://github.com/AbdulAzizSajib/event-management-platform-client)
+
+</td>
+<td width="50%" valign="top">
+
+### Project Management System
+
+Team workspaces with projects, tasks and subtasks, role-based membership, real-time notifications and email invitations.
+
+`Next.js`
+
+[Live site](https://projment.vercel.app/) or [view code](https://github.com/AbdulAzizSajib/project-management-client)
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+### Rajshahi Mango
+
+An online fruit shop with its own admin dashboard.
+
+`Next.js`
+
+[Live site](https://www.rajshahimango.site)
+
+</td>
+<td width="50%" valign="top">
+
+### Stack Symbols
+
+An icon library for tech stacks. My portfolio uses its icons.
+
+[Live site](https://stacksymbols.vercel.app)
+
+</td>
+</tr>
+</table>
+
+## Tech stack
 
 **Frontend**
 
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
-![React](https://img.shields.io/badge/React-61DAFB?style=flat-square&logo=react&logoColor=black)
-![Next.js](https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=next.js&logoColor=white)
-![Vue.js](https://img.shields.io/badge/Vue.js-4FC08D?style=flat-square&logo=vue.js&logoColor=white)
-![Nuxt.js](https://img.shields.io/badge/Nuxt.js-00DC82?style=flat-square&logo=nuxt.js&logoColor=white)
-![Tailwind CSS](https://img.shields.io/badge/Tailwind-06B6D4?style=flat-square&logo=tailwindcss&logoColor=white)
-![Ant Design](https://img.shields.io/badge/Ant_Design-0170FE?style=flat-square&logo=antdesign&logoColor=white)
+<p>
+  <img alt="TypeScript" src="https://img.shields.io/badge/TypeScript-171717?style=for-the-badge&logo=typescript&logoColor=3178C6">
+  <img alt="JavaScript" src="https://img.shields.io/badge/JavaScript-171717?style=for-the-badge&logo=javascript&logoColor=F7DF1E">
+  <img alt="Vue.js" src="https://img.shields.io/badge/Vue.js-171717?style=for-the-badge&logo=vuedotjs&logoColor=4FC08D">
+  <img alt="Nuxt" src="https://img.shields.io/badge/Nuxt-171717?style=for-the-badge&logo=nuxt&logoColor=00DC82">
+  <img alt="React" src="https://img.shields.io/badge/React-171717?style=for-the-badge&logo=react&logoColor=61DAFB">
+  <img alt="Next.js" src="https://img.shields.io/badge/Next.js-171717?style=for-the-badge&logo=nextdotjs&logoColor=white">
+  <img alt="Tailwind CSS" src="https://img.shields.io/badge/Tailwind%20CSS-171717?style=for-the-badge&logo=tailwindcss&logoColor=06B6D4">
+  <img alt="Ant Design" src="https://img.shields.io/badge/Ant%20Design-171717?style=for-the-badge&logo=antdesign&logoColor=1677FF">
+</p>
 
-**State Management**
+**State and data**
 
-![Redux](https://img.shields.io/badge/Redux-764ABC?style=flat-square&logo=redux&logoColor=white)
-![Zustand](https://img.shields.io/badge/Zustand-000000?style=flat-square&logoColor=white)
-![Pinia](https://img.shields.io/badge/Pinia-FFD859?style=flat-square&logo=vue.js&logoColor=black)
+<p>
+  <img alt="Pinia" src="https://img.shields.io/badge/Pinia-171717?style=for-the-badge&logo=pinia&logoColor=FFD859">
+  <img alt="Zustand" src="https://img.shields.io/badge/Zustand-171717?style=for-the-badge">
+  <img alt="Redux" src="https://img.shields.io/badge/Redux-171717?style=for-the-badge&logo=redux&logoColor=9B72D6">
+  <img alt="React Query" src="https://img.shields.io/badge/React%20Query-171717?style=for-the-badge&logo=reactquery&logoColor=FF4154">
+</p>
 
-**Backend & Database**
+**Backend**
 
-![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=node.js&logoColor=white)
-![Express.js](https://img.shields.io/badge/Express.js-000000?style=flat-square&logo=express&logoColor=white)
-![Prisma](https://img.shields.io/badge/Prisma-2D3748?style=flat-square&logo=prisma&logoColor=white)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)
-![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white)
-![JWT](https://img.shields.io/badge/JWT-000000?style=flat-square&logo=jsonwebtokens&logoColor=white)
+<p>
+  <img alt="Node.js" src="https://img.shields.io/badge/Node.js-171717?style=for-the-badge&logo=nodedotjs&logoColor=5FA04E">
+  <img alt="Express" src="https://img.shields.io/badge/Express-171717?style=for-the-badge&logo=express&logoColor=white">
+  <img alt="Prisma" src="https://img.shields.io/badge/Prisma-171717?style=for-the-badge&logo=prisma&logoColor=white">
+  <img alt="PostgreSQL" src="https://img.shields.io/badge/PostgreSQL-171717?style=for-the-badge&logo=postgresql&logoColor=6E9FD6">
+  <img alt="MongoDB" src="https://img.shields.io/badge/MongoDB-171717?style=for-the-badge&logo=mongodb&logoColor=47A248">
+  <img alt="JWT" src="https://img.shields.io/badge/JWT-171717?style=for-the-badge&logo=jsonwebtokens&logoColor=white">
+</p>
 
-**DevOps & Tools**
+**Tools**
 
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white)
-![Vite](https://img.shields.io/badge/Vite-646CFF?style=flat-square&logo=vite&logoColor=white)
-![Postman](https://img.shields.io/badge/Postman-FF6C37?style=flat-square&logo=postman&logoColor=white)
-![Figma](https://img.shields.io/badge/Figma-F24E1E?style=flat-square&logo=figma&logoColor=white)
+<p>
+  <img alt="Docker" src="https://img.shields.io/badge/Docker-171717?style=for-the-badge&logo=docker&logoColor=2496ED">
+  <img alt="Git" src="https://img.shields.io/badge/Git-171717?style=for-the-badge&logo=git&logoColor=F05032">
+  <img alt="Vite" src="https://img.shields.io/badge/Vite-171717?style=for-the-badge&logo=vite&logoColor=9499FF">
+  <img alt="Postman" src="https://img.shields.io/badge/Postman-171717?style=for-the-badge&logo=postman&logoColor=FF6C37">
+  <img alt="Figma" src="https://img.shields.io/badge/Figma-171717?style=for-the-badge&logo=figma&logoColor=F24E1E">
+</p>
 
-</div>
+## Work experience
 
----
+**Software Engineer, ACI Limited**<br>
+October 2024 to present
 
-## `> ls ./projects`
+- Build responsive, accessible interfaces for internal business systems with Vue.js and Tailwind CSS
+- Connect them to REST APIs and improve data flow and performance
+- Raised user engagement by 25% through repeated UX improvements
 
-<table>
-  <tr>
-    <td width="50%" valign="top">
-      <h3>🏢 Onboarding Management System</h3>
-      <p><code>Vue.js</code> · <code>Pinia</code> · <code>Tailwind CSS</code></p>
-      <p>Employee onboarding & HR data platform with dynamic multi-step forms, admin panel for roles & org structure, and automated ID card generation.</p>
-      <a href="https://apps.acibd.com/hr-form">🔗 Live</a>
-    </td>
-    <td width="50%" valign="top">
-      <h3>📈 Performance Management System</h3>
-      <p><code>Vue.js</code> · <code>Pinia</code> · <code>Tailwind CSS</code></p>
-      <p>KPI/KRA tracking system with dashboards, scorecards, multi-level approval workflows (Supervisor → HOD), and flexible monthly/quarterly/yearly cycles.</p>
-      <a href="https://app.acibd.com/pms-admin">🔗 Live</a>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <h3>💊 Ousadbazar Pharmacy E-Commerce</h3>
-      <p><code>Next.js</code> · <code>Zustand</code> · <code>Tailwind CSS</code></p>
-      <p>Online pharmacy with product search & filtering, secure checkout, REST API integration, and performance-optimized UX across all devices.</p>
-      <a href="http://ousadbazar.com">🔗 Live</a>
-    </td>
-    <td width="50%" valign="top">
-      <h3>🎉 Planora Event Management Platform</h3>
-      <p><code>Next.js</code> · <code>Express.js</code> · <code>Prisma</code> · <code>PostgreSQL</code></p>
-      <p>Full-stack platform with auth (email/Google/OTP), payment integration, real-time chat via Socket.IO, and dashboards for users & admins.</p>
-      <a href="https://planora-platform.vercel.app">🔗 Live</a>
-    </td>
-  </tr>
-</table>
+**Frontend Web Developer, Encoderbase**<br>
+November 2023 to June 2024
 
----
+- Built and maintained the interface of a CRM system
+- Integrated APIs and payment gateways
+- Kept the UI consistent across platforms
 
-## `> git log --stat`
+## Education
 
-<div align="center">
-  <img width="49%" src="https://github-readme-stats.vercel.app/api?username=abdulazizsajib&show_icons=true&theme=github_dark&hide_border=true&bg_color=0d1117&title_color=58a6ff&icon_color=58a6ff&text_color=c9d1d9" />
-  <img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs?username=abdulazizsajib&layout=compact&theme=github_dark&hide_border=true&bg_color=0d1117&title_color=58a6ff&text_color=c9d1d9" />
-</div>
+**B.Sc. in Computer Science and Engineering**<br>
+American International University-Bangladesh (AIUB), 2024
 
-<div align="center">
-  <img width="70%" src="https://github-readme-streak-stats.herokuapp.com/?user=abdulazizsajib&theme=github-dark-blue&hide_border=true&background=0d1117&ring=58a6ff&fire=58a6ff&currStreakLabel=58a6ff" />
-</div>
+## GitHub activity
 
----
-
-## `> cat education.md`
-
-```
-🎓  B.Sc. Computer Science & Engineering
-    American International University Bangladesh (AIUB)
-    GPA: 3.27  ·  Graduated 2024
-
-📘  Higher Secondary Certificate — Science
-    Bangladesh Navy College  ·  GPA: 4.83  ·  2019
-
-📗  Secondary School Certificate — Science
-    Siraj Mia Memorial Model School  ·  GPA: 5.00  ·  2017
-```
-
----
-
-## `> ping --me`
-
-<div align="center">
-
-| Channel | Link |
-|---|---|
-| 📧 Email | [abdulazizsajib@gmail.com](mailto:abdulazizsajib@gmail.com) |
-| 💼 LinkedIn | [linkedin.com/in/abdulazizsajib](https://linkedin.com/in/abdulazizsajib) |
-| 🌐 Portfolio | [abdulazizsajib.vercel.app](https://abdulazizsajib.vercel.app) |
-| 📞 Phone | +880 1708-467621 |
-
-</div>
-
----
-
-<div align="center">
-
-![Visitor Count](https://komarev.com/ghpvc/?username=abdulazizsajib&color=58a6ff&style=flat-square&label=profile+views)
-
-*"First, solve the problem. Then, write the code."*
-
-</div>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-activity-graph.vercel.app/graph?username=AbdulAzizSajib&hide_border=true&area=true&radius=16&bg_color=0a0a0a&color=e5e7eb&title_color=f3f4f6&line=ec4899&point=f97316&area_color=6366f1">
+  <img alt="Graph of my recent GitHub contributions" src="https://github-readme-activity-graph.vercel.app/graph?username=AbdulAzizSajib&hide_border=true&area=true&radius=16&bg_color=ffffff&color=374151&title_color=374151&line=ec4899&point=f97316&area_color=6366f1" width="100%">
+</picture>
